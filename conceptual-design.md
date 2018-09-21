@@ -33,5 +33,10 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |2. Material |2. Material |
 |3. Data||
 
+![capture1](https://user-images.githubusercontent.com/42520163/45892278-46ee8f80-bde5-11e8-940c-ac2016896c38.PNG)
+
+###  2.5: Write the glass box representation of the above system
+
+
 
 
