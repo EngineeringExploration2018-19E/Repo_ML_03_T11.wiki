@@ -58,5 +58,11 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |Loading the missile chamber||||| 
 |Launching the missile|||||
 
+## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
+### Concept 1
+### Concept 2
+### Concept 3
+### Concept 4
+
 
 
