@@ -60,6 +60,7 @@ Welcome to the Repo_ML_03_T11 wiki!
 5.	Rugged 
 
 ### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+
 **Problem definitionversion1.1**
 
 “Design a stable and automated missile launching device. The energy resource should be battery as the device is automatically operated. It should be rugged and userfriendly.”
@@ -72,6 +73,7 @@ Welcome to the Repo_ML_03_T11 wiki!
 5. It should store minimum of 15-20 missiles. 
 
 **Problem definitionversion1.2**
+
 “Design a stable and automated missile launching device. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg. The minimum range of the projectile should be 6 feet and the device should be capable of storing 15-20 missiles. The energy resource should be battery and last at least for 3 hours. It should be rugged and userfriendly”
 
 ### Establish functions
@@ -80,5 +82,6 @@ Welcome to the Repo_ML_03_T11 wiki!
 3.  Auto reloads the missiles
 4.  All terrain movable
 
-### Problem definitionversion1.3
+**Problem definitionversion1.3**
+
 “Design an attractive, stable and automated missile launching device. It should be all terrain movable and should be able to launch multiple missiles at a time. User should be able to set the target and launch the missile. The missiles should be automatically reloaded. The minimum range of the projectile should be 6 feet and the device should be capable of storing 15-20 missiles. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg.  The resource energy should last at least for 3 hours. The launcher should be 360 degree rotatable. It should be rugged and userfriendly.”
