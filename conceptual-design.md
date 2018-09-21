@@ -42,7 +42,21 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 
 ### Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions. (You are allowed to use internet to explore means)
 
-
+|**Function**|**Mean1**|**Mean2**|**Mean3**|**Mean4**|
+|-----|----|----|---|----|
+|Actuate electricity|||||
+|Supply power|||||
+|Process data|||||
+|Starts all the subsystems|||||
+|Connects the circuits|||||
+|Motor starts rotating|||||
+|Executes the movement|||||
+|Storing the missiles in the main storage|||||
+|Loading 4 missiles into the magazine|||||
+|Locating the target according|||||
+|Aiming at the target|||||
+|Loading the missile chamber||||| 
+|Launching the missile|||||
 
 
 
