@@ -1,6 +1,22 @@
-# Task 2.1: For the chosen need statement, write the problem definition 
+### Task 2.1: For the chosen need statement, write the problem definition 
 
 “Design an attractive, stable and automated missile launching device. It should be all terrain movable and should be able to launch multiple missiles at a time. User should be able to set the target and launch the missile. The missiles should
 be automatically reloaded. The minimum range of the projectile should be 6 feet and the device should be capable of storing 15-20 missiles. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg.  The resource energy should last at least for 3 hours. The launcher should be 360 degree rotatable. It should be rugged and userfriendly.”
 
-# Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
+###Task 2.2: Write Use case diagram to represent the above system.
+
+
+### Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
+|**Use case**|**Sub functions list**|
+|----------------------|---------------------------------------|
+|**1.Starting a device**|Actuate electricity
+|                     |  Supply power|
+ |                     | Process data |
+ |                     | Starts all the subsystems|
+|**2.Controlling the movement**|Accepting data from the user|
+||Connects the circuits |
+||Motors starts rotating|
+||Executes the movement|
+
+
+
