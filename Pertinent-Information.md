@@ -75,6 +75,8 @@ The ASME Mechanisms and Robotics Committee operate under the auspices of the AS
 Fig.6.5 controller.
 
   Remote controls in military usage employ jamming and countermeasures against jamming. Jammers are used to disable or sabotage the enemy's use of remote controls. The distances for military remote controls also tend to be much longer, up to intercontinental distance satellite linked remote controls used by the U.S. for their unmanned airplanes(drones) in Afghanistan, Iraq and Pakistan. Remote controls are used by insurgents in Iraq and Afghanistan to attack coalition and government troops with roadside improvised explosive devices, and terrorists in Iraq are reported in the media to use modified TV remote controls to detonate bombs.
+
+
 ### v. Mechanical machines:
 ![](https://study.com/cimages/multimages/16/gearsandcogs.jpg)
 Fig.6.6 cog gear.
