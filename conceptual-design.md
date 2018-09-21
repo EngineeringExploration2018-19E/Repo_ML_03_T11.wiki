@@ -25,7 +25,13 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |**5.Command to launch**|Process data to launch|
 ||Loading the missile chamber |
 ||Launching the missile |
+### Task 2.4: List the inputs, outputs of the system and represent black box model 
 
+|**Inputs**|**Outputs**|
+|----------------------|---------------------------------------|
+|1. Energy resource|1.Energy resource|
+|2. Material |2. Material |
+|3. Data||
 
 
 
