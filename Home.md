@@ -31,7 +31,7 @@ Welcome to the Repo_ML_03_T11 wiki!
 |5.Based on the storage of the missile and launching|It should launch 4 missiles at a time and should store min 15-20 ping pong|
 |6.Based on the rotation of the launcher |It should be 360 degree rotatable|
 
-## Identify client’s objectives
+### Identify client’s objectives
 1: Prepare a list of design objectives
 
 |Sl.No  | Objectives|
@@ -41,7 +41,7 @@ Welcome to the Repo_ML_03_T11 wiki!
 |  03   |Rugged        |
 | 04	 |User friendly|
 
-## 1.2 Prioritize the identified design objectives
+### 1.2 Prioritize the identified design objectives
 **Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)**
 
 |Objectives  |	Stable |Energy resource |360 degree rotation |	Rugged | User friendly | Marks |
