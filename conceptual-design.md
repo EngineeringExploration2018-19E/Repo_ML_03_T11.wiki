@@ -37,6 +37,11 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 
 ###  2.5: Write the glass box representation of the above system
 
+![capture2](https://user-images.githubusercontent.com/42520163/45893260-4e636800-bde8-11e8-805c-016525efe879.PNG)
+
+### Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions. (You are allowed to use internet to explore means)
+
+
 
 
 
