@@ -13,10 +13,19 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |                     |  Supply power|
  |                     | Process data |
  |                     | Starts all the subsystems|
-|**2.Controlling the movement**|Accepting data from the user|
+|**2.Controlling the movement**|Process data|
 ||Connects the circuits |
 ||Motors starts rotating|
 ||Executes the movement|
+|**3.Loading missiles**|Storing the missiles in the main storage
+|   |Loading 4 missiles into the magazine|
+|**4.Setting the target**|Process data|
+||Locating the target according to data|
+||Aiming at the target| 
+|**5.Command to launch**|Process data to launch|
+||Loading the missile chamber |
+||Launching the missile |
+
 
 
 
