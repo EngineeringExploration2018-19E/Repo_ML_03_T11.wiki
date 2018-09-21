@@ -4,9 +4,11 @@ Having been a mainstay of modern militaries for so long, will the tank continue 
 Looking out beyond Challenger 2 all the ‘future’ studies indicate that there will be an enduring need for mobile and survivable fighting vehicles,” says William Suttie from the UK’s Dstl. “Whatever we do, the chances are other nations will continue to field heavy main battle tanks, hence we will continue to need something that can do what current MBTs can do, even if it looks different from current vehicles.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSh7q8y71DjVvMlPJsGVt2zUYVfr_cmaHQ8IwnDkvuLXaWW81o)
+
 Fig.1.1 Arcane fighting vehicles
 
 ![](https://i.imgur.com/fioYb4a.jpg)
+
 Fig.1.2 leopard 2A6 main battle tanks
 
 ## 1. INFORMATION SOURCES TO BE SEARCHED:
@@ -51,6 +53,8 @@ Fig.2.1 Arjun MBT [3]
 
 ### 4.COMPONENTS:
 
+![table1](https://user-images.githubusercontent.com/42520163/45902124-17e71680-be03-11e8-9d91-23b86fb47899.PNG)
+
 
 ## 5) DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT:
 
@@ -83,7 +87,7 @@ In this video they have taught how to make a Cannon - Powerful shoot Cannon.    
 
 DC Electric motor 3v 6v DIY ping pong ball launcher robot wheel car b24. In this video they have powered the launchers with rolling friction. Two motors are fixed with the wheels and they are rotated in opposite direction so that our target launches in forward direction. When we place ping pong balls in between two rotating wheels, the friction which is produced in between the ball and wheels helps in projectile motion.
 
-v. ping pong launcher
+### v. ping pong launcher
 
 ![sol5](https://user-images.githubusercontent.com/42520163/45901512-c89fe680-be00-11e8-95ef-7e5e0af83458.PNG)
 (https://www.youtube.com/watch?v=UztyZoW2ADk)
