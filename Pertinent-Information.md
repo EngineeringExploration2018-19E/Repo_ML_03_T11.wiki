@@ -39,7 +39,8 @@ Fig.2.1 Arjun MBT [3]
 
 ### i.Vacuum cleaner
 
- 
+ ![vc](https://user-images.githubusercontent.com/42520163/45901417-72cb3e80-be00-11e8-92d6-5039da0420c4.PNG)
+
 (https://www.youtube.com/watch?v=jkQsBD5WtDo)
 
 ### ii.Charging and discharging of capacitor:
