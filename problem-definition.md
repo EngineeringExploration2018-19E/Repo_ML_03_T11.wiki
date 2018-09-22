@@ -13,11 +13,11 @@ Welcome to the Repo_ML_03_T11 wiki!
 |4.	Should it be multiple missile launching vehicle?|
 |5.	How many missiles should the tank store?|
 |6.	Should it be Attack resistance?|
-|7.	What should be the Cost of the tank| 
-|8. What should be the weight of the tank|**Identify constraints**|
+|7.	What should be the Cost of the tank|**Identify constraints**|
+|8. What should be the weight of the tank|
 |9. What should be the time limit for the Resource to last?|
-|10. Should it automating launch the missile?|
-|11. Should it automatically sense the target?|**Establish functions**|
+|10. Should it automatically launch the missile?|**Establish functions**|
+|11. Should it automatically sense the target?|
 |12. Should it Auto reload?|
 |13. Whether it should be all terrain movable or not?|
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
