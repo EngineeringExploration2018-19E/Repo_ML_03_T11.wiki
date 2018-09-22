@@ -38,7 +38,8 @@
 |    01 |Energy resource|
 |    02 |	Stable |
 |  03   |Rugged        |
-| 04	 |User friendly|
+|  04   |360 degree rotation|
+| 05	 |User friendly|
 
 ### 1.2 Prioritize the identified design objectives
 **Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)**
