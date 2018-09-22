@@ -44,19 +44,19 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 
 |**Function**|**Mean1**|**Mean2**|**Mean3**|**Mean4**|
 |-----|----|----|---|----|
-|Actuate electricity|||||
-|Supply power|||||
-|Process data|||||
+|Actuate electricity|Dry cell|Lithium ion polymer battery|Aluminium-ion battery|Nickel–zinc battery|
+|Supply power|copper wire|aluminium wire|twisted pair|Coaxial Cable|
+|Process data|robot operating system|Aurdino|roboMind|roboDK|
 |Starts all the subsystems|||||
-|Connects the circuits|||||
-|Motor starts rotating|||||
-|Executes the movement|||||
-|Storing the missiles in the main storage|||||
-|Loading 4 missiles into the magazine|||||
-|Locating the target according|||||
-|Aiming at the target|||||
-|Loading the missile chamber||||| 
-|Launching the missile|||||
+|Connects the circuits|breadboard||||
+|Motor starts rotating|stepper motor|servo motor|DC motor|hydraulic|
+|Executes the movement|capillary rubber track|rubber wheels|metallic wheels|capillary metallic track|
+|Storing the missiles in the main storage|plastic ||||
+|Loading 4 missiles into the magazine|piston |pressure|hydraulics|spring|
+|Locating the target according|laser|gps|||
+|Aiming at the target|joystick||||
+|Loading the missile chamber|piston|pressure|hydraulics|spring| 
+|Launching the missile|aurdino||||
 
 ## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
 ### Concept 1
