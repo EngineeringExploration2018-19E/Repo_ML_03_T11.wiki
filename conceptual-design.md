@@ -98,6 +98,7 @@ The Best concept selected is **Design Idea 1**
 
 ## Justification
 |**Design Idea no**|**Objectives**|**Score given**|**Justification**|
+|---|----|----|---|
 ||**User friendly**|||
 ||**Cost**|||
 |1|**All terrain movable**|||
