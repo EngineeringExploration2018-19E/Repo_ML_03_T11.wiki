@@ -82,7 +82,45 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |360 degree rotation||
 
 ## PUGH Chart
-   
+|**Objectives**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
+|---------|---------|--------|---------|-------|
+|**User friendly**|||||
+|**Cost**|||||
+|**All terrain movable**|||||
+|**Use of standard parts**|||||
+|**360 degree rotation**|||||   
+|**+ Score**|||||
+|**- Score**|||||
+|**Total**|||||
 
 
+The Best concept selected is **Design Idea 1**
+
+## Justification
+|**Design Idea no**|**Objectives**|**Score given**|**Justification**|
+||**User friendly**|||
+||**Cost**|||
+|1|**All terrain movable**|||
+||**Use of standard parts**|||
+||**360 degree rotation**|||
+||**User friendly**|||
+||**Cost**|||
+|2|**All terrain movable**|||
+||**Use of standard parts**|||
+||**360 degree rotation**|||
+||**User friendly**|||
+||**Cost**|||
+|1|**All terrain movable**|||
+||**Use of standard parts**|||
+||**360 degree rotation**|||
+||**User friendly**|||
+||**Cost**|||
+|3|**All terrain movable**|||
+||**Use of standard parts**|||
+||**360 degree rotation**|||
+||**User friendly**|||
+||**Cost**|||
+|4|**All terrain movable**|||
+||**Use of standard parts**|||
+||**360 degree rotation**|||
 
