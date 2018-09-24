@@ -48,3 +48,6 @@
 
 ## Component Hierarchy
 
+![capture5](https://user-images.githubusercontent.com/42520163/45970251-a651d700-c053-11e8-8096-3a18b60c4ae2.PNG)
+
+
