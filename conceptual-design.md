@@ -65,13 +65,21 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 ### Concept 4
 
 ## Below are the identified and prioritized objectives
-1. Userfriendly
+1. User friendly
 2. Cost
 3. All terrain movable
 4. Use of standard parts
 5. 360 degree rotation
 
 ## Assign weightage for the stated objectives
+### |**Objectives**|**Weightage**|
+|User friendly||
+|Cost||
+|All terrain movable||
+|Use of standard parts||
+|360 degree rotation||
+
+## PUGH Chart
    
 
 
