@@ -63,6 +63,8 @@ Fig.2.1 Arjun MBT [3]
 ### i. Remote control tank
 
 ![1sol](https://user-images.githubusercontent.com/42520163/45901459-98f0de80-be00-11e8-8ded-e8cf94c28d7c.PNG)
+
+
 (https://www.youtube.com/watch?v=JQrP7MDZdIo&t=96s)
 
 In this tutorial they have shown how to build a remote controlled car / tank. They have added a   Wi-Fi camera to make the Tank more equipped. They have used the nRF24L+ module for remote control. With this tutorial, you can learn motor control with the joystick, remote motor control and motor control with the nRF24L01. Arduino software is used to control the model automatically. Capillary track is used which is made up of rubber to increase the friction and stability of the tank.
@@ -70,6 +72,7 @@ In this tutorial they have shown how to build a remote controlled car / tank. Th
 ### ii. Missile launching truck
 
 ![sol2](https://user-images.githubusercontent.com/42520163/45901467-a312dd00-be00-11e8-9b7e-9a737cb0d720.PNG)
+
 (https://www.youtube.com/watch?v=7bkcNDK_yNU&list=LL_ulqNUFVbcHsH-Ub_DZppw&pbjreload=10)
 
  In this video they have taught how to make Missile Launcher Truck From Cardboard - DIY Truck. It launches missiles missile by rotating the launcher by 360 degrees. Here we use cardboard to create our model. Ice-cream stick has been used as a base for missile gun. Motor has been attached to the launching gun so that our missile gun can rotate to 360-degrees.
@@ -77,6 +80,7 @@ In this tutorial they have shown how to build a remote controlled car / tank. Th
 ### iii.  powerful cannon car
 
 ![sol3](https://user-images.githubusercontent.com/42520163/45901484-af973580-be00-11e8-8bbd-96b01dd736f3.PNG)
+
 (https://www.youtube.com/watch?v=eqMEbxcnRuw)
 
 In this video they have taught how to make a Cannon - Powerful shoot Cannon.                     They have used elastic rubber sheet to make capillary track to increase the friction between model and surface. This capillary track is supported to the wheels which is in turn connected to the motor which is powered by battery. This cannon is not rotatable up to 360-degrees. It is fixed and the tank is allowed to move only in forward and backward directions.
@@ -85,6 +89,7 @@ In this video they have taught how to make a Cannon - Powerful shoot Cannon.    
 ### iv. ping pong launcher
 
 ![sl4](https://user-images.githubusercontent.com/42520163/45901497-ba51ca80-be00-11e8-8778-c182ec9ba400.PNG)
+
 (https://www.youtube.com/watch?v=kMD8BT2-jFY)
 
 DC Electric motor 3v 6v DIY ping pong ball launcher robot wheel car b24. In this video they have powered the launchers with rolling friction. Two motors are fixed with the wheels and they are rotated in opposite direction so that our target launches in forward direction. When we place ping pong balls in between two rotating wheels, the friction which is produced in between the ball and wheels helps in projectile motion.
@@ -92,6 +97,7 @@ DC Electric motor 3v 6v DIY ping pong ball launcher robot wheel car b24. In this
 ### v. ping pong launcher
 
 ![sol5](https://user-images.githubusercontent.com/42520163/45901512-c89fe680-be00-11e8-95ef-7e5e0af83458.PNG)
+
 (https://www.youtube.com/watch?v=UztyZoW2ADk)
 New ping-pong launcher, which uses to XL motors geared to speed to fire up to 5 balls. The mechanism is very simple, yet it managed to fire very quickly and quite far. The cannon is made up of plastic to give good support for launching ping pong balls. Here also two motors are fixed with the wheels and they are rotated in opposite direction so that our target launches in forward direction. When we place ping pong balls in between two rotating wheels, the friction which is produced in between the ball and wheels helps in projectile motion.
 
