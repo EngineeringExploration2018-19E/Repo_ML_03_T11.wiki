@@ -104,21 +104,25 @@ The Best concept selected is **Design Idea 1**
 |1|**All terrain movable**|||
 ||**Use of standard parts**|||
 ||**360 degree rotation**|||
+|||||
 ||**User friendly**|||
 ||**Cost**|||
 |2|**All terrain movable**|||
 ||**Use of standard parts**|||
 ||**360 degree rotation**|||
+|||||
 ||**User friendly**|||
 ||**Cost**|||
 |1|**All terrain movable**|||
 ||**Use of standard parts**|||
 ||**360 degree rotation**|||
+|||||
 ||**User friendly**|||
 ||**Cost**|||
 |3|**All terrain movable**|||
 ||**Use of standard parts**|||
 ||**360 degree rotation**|||
+|||||
 ||**User friendly**|||
 ||**Cost**|||
 |4|**All terrain movable**|||
