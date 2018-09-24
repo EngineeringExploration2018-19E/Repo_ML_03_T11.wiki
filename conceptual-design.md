@@ -72,7 +72,9 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 5. 360 degree rotation
 
 ## Assign weightage for the stated objectives
-### |**Objectives**|**Weightage**|
+
+|**Objectives**|**Weightage**|
+|-----|-----|
 |User friendly||
 |Cost||
 |All terrain movable||
