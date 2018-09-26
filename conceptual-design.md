@@ -86,20 +86,20 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 
 |**Objectives**|**Weightage**|
 |-----|-----|
-|**User friendly**||
-|**Cost**||
-|**All terrain movable**||
-|**Use of standard parts**||
-|**360 degree rotation**||
+|**User friendly**|6|
+|**Cost**|5|
+|**All terrain movable**|8|
+|**Use of standard parts**|7|
+|**360 degree rotation**|9|
 
 ## PUGH Chart
 |**Objectives**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |---------|---------|--------|---------|-------|
-|**User friendly**|||||
-|**Cost**|||||
-|**All terrain movable**|||||
-|**Use of standard parts**|||||
-|**360 degree rotation**|||||   
+|**User friendly**|||DATUM||
+|**Cost**|||DATUM||
+|**All terrain movable**|||DATUM||
+|**Use of standard parts**|||DATUM||
+|**360 degree rotation**|||DATUM||   
 |**+ Score**|||||
 |**- Score**|||||
 |**Total**|||||
