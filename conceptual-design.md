@@ -60,7 +60,13 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 
 ## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
 ### Concept 1
+
+![concept 1](https://user-images.githubusercontent.com/42520163/46057909-c4aff380-c175-11e8-84c4-c82b3af8bf78.jpg)
+
 ### Concept 2
+
+![concept 2](https://user-images.githubusercontent.com/42520163/46057914-d0031f00-c175-11e8-8227-271d4759d6c4.jpg)
+
 ### Concept 3
 ### Concept 4
 
