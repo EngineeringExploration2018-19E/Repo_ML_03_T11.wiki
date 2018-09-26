@@ -95,14 +95,14 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 ## PUGH Chart
 |**Objectives**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |---------|---------|--------|---------|-------|
-|**User friendly**|||DATUM||
-|**Cost**|||DATUM||
-|**All terrain movable**|||DATUM||
-|**Use of standard parts**|||DATUM||
-|**360 degree rotation**|||DATUM||   
-|**+ Score**|||||
-|**- Score**|||||
-|**Total**|||||
+|**User friendly**|++|+|DATUM|+|
+|**Cost**|+|-|DATUM|-|
+|**All terrain movable**|++|++|DATUM|--|
+|**Use of standard parts**|+|+|DATUM|-|
+|**360 degree rotation**|++|++|DATUM|++|   
+|**+ Score**|58|47|0|24|
+|**- Score**|0|5|0|28|
+|**Total**|58|42|0|-4|
 
 
 The Best concept selected is **Design Idea 1**
