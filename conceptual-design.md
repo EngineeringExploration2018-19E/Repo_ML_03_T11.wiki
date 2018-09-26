@@ -110,11 +110,11 @@ The Best concept selected is **Design Idea 1**
 ## Justification
 |**Design Idea no**|**Objectives**|**Score given**|**Justification**|
 |---|----|----|---|
-||**User friendly**|||
-||**Cost**|||
-|1.|**All terrain movable**|58||
-||**Use of standard parts**|||
-||**360 degree rotation**|||
+||**User friendly**|+12|it is more userfrienddlyas it has only one motor to control|
+||**Cost**|-5|it cost high as it has standard parts such as capillary track|
+|1.|**All terrain movable**|+16|it has capillary track which helps to move in all terrain|
+||**Use of standard parts**|+7|standard parts such as spring, capillary track is used|
+||**360 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
 |||||
 ||**User friendly**|||
 ||**Cost**|||
