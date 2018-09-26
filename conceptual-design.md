@@ -68,7 +68,12 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 ![concept 2](https://user-images.githubusercontent.com/42520163/46057914-d0031f00-c175-11e8-8227-271d4759d6c4.jpg)
 
 ### Concept 3
+
+![concept 3](https://user-images.githubusercontent.com/42520163/46058043-8535d700-c176-11e8-8e7d-3ec7850f4e5a.jpg)
+
 ### Concept 4
+
+![concept 4](https://user-images.githubusercontent.com/42520163/46058037-7b13d880-c176-11e8-90c5-ae7eaf698206.jpg)
 
 ## Below are the identified and prioritized objectives
 1. User friendly
