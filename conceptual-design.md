@@ -116,20 +116,20 @@ The Best concept selected is **Design Idea 1**
 ||**Use of standard parts**|+7|standard parts such as spring, capillary track is used|
 ||**360 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
 |||||
-||**User friendly**|||
-||**Cost**|||
-|2.|**All terrain movable**|42||
-||**Use of standard parts**|||
-||**360 degree rotation**|||
+||**User friendly**|+6||
+||**Cost**|-5||
+|2.|**All terrain movable**|+16||
+||**Use of standard parts**|+7||
+||**360 degree rotation**|+18||
 |||||
-||**User friendly**|||
-||**Cost**|||
+||**User friendly**|0||
+||**Cost**|0||
 |3.|**All terrain movable**|0||
-||**Use of standard parts**|||
-||**360 degree rotation**|||
+||**Use of standard parts**|0||
+||**360 degree rotation**|0||
 |||||
-||**User friendly**|||
-||**Cost**|||
-|4.|**All terrain movable**|-4||
-||**Use of standard parts**|||
-||**360 degree rotation**|||
+||**User friendly**|+6||
+||**Cost**|-5||
+|4.|**All terrain movable**|-16||
+||**Use of standard parts**|-7||
+||**360 degree rotation**|+18||
