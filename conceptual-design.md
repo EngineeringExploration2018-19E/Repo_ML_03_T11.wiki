@@ -15,7 +15,6 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
  |                     | Starts all the subsystems|
 |**2.Controlling the movement**|Process data|
 ||Connects the circuits |
-||Motors starts rotating|
 ||Executes the movement|
 |**3.Loading missiles**|Storing the missiles in the main storage
 |   |Loading 4 missiles into the magazine|
@@ -46,17 +45,16 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |-----|----|----|---|----|
 |Actuate electricity|Dry cell|Lithium ion polymer battery|Aluminium-ion battery|Nickel–zinc battery|
 |Supply power|copper wire|aluminium wire|twisted pair|Coaxial Cable|
-|Process data|robot operating system|Aurdino|roboMind|roboDK|
-|Starts all the subsystems|||||
-|Connects the circuits|breadboard||||
-|Motor starts rotating|stepper motor|servo motor|DC motor|hydraulic|
-|Executes the movement|capillary rubber track|rubber wheels|metallic wheels|capillary metallic track|
-|Storing the missiles in the main storage|plastic ||||
-|Loading 4 missiles into the magazine|piston |pressure|hydraulics|spring|
+|Process data|Aurdino||||
+|Starts all the subsystems|12v battery|9v battery|||
+|Connects the circuits|breadboard|5v relay|||
+|Motor starts rotating|stepper motor|servo motor|DC motor|dial motor|
+|Executes the movement|capillary rubber track|rubber wheels|metallic wheels||
+|Storing the missiles in the main storage|plastic container ||||
+|Loading 4 missiles into the magazine|rotating fan|piston |pressure|spring|
 |Locating the target according|laser|gps|||
-|Aiming at the target|joystick||||
-|Loading the missile chamber|piston|pressure|hydraulics|spring| 
-|Launching the missile|aurdino||||
+|Aiming at the target|joystick|Bluetooth|||
+|Launching the missile|roller mechanism|spring mechanism|||
 
 ## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
 ### Concept 1
@@ -80,7 +78,7 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 2. Cost
 3. All terrain movable
 4. Use of standard parts
-5. 360 degree rotation
+5. 180 degree rotation
 
 ## Assign weightage for the stated objectives
 
@@ -90,7 +88,7 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |**Cost**|5|
 |**All terrain movable**|8|
 |**Use of standard parts**|7|
-|**360 degree rotation**|9|
+|**180 degree rotation**|9|
 
 ## PUGH Chart
 |**Objectives**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
@@ -99,7 +97,7 @@ be automatically reloaded. The minimum range of the projectile should be 6 feet 
 |**Cost**|+|-|DATUM|-|
 |**All terrain movable**|++|++|DATUM|--|
 |**Use of standard parts**|+|+|DATUM|-|
-|**360 degree rotation**|++|++|DATUM|++|   
+|**180 degree rotation**|++|++|DATUM|++|   
 |**+ Score**|58|47|0|24|
 |**- Score**|0|5|0|28|
 |**Total**|58|42|0|-4|
@@ -110,26 +108,26 @@ The Best concept selected is **Design Idea 1**
 ## Justification
 |**Design Idea no**|**Objectives**|**Score given**|**Justification**|
 |---|----|----|---|
-||**User friendly**|+12|it is more userfrienddlyas it has only one motor to control|
+||**User friendly**|+12|it is more user-friendly as it has only one motor to control|
 ||**Cost**|-5|it cost high as it has standard parts such as capillary track|
 |1.|**All terrain movable**|+16|it has capillary track which helps to move in all terrain|
 ||**Use of standard parts**|+7|standard parts such as spring, capillary track is used|
-||**360 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
+||**180 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
 |||||
 ||**User friendly**|+6||
 ||**Cost**|-5||
 |2.|**All terrain movable**|+16||
 ||**Use of standard parts**|+7||
-||**360 degree rotation**|+18||
+||**180 degree rotation**|+18||
 |||||
 ||**User friendly**|0||
 ||**Cost**|0||
 |3.|**All terrain movable**|0||
 ||**Use of standard parts**|0||
-||**360 degree rotation**|0||
+||**180 degree rotation**|0||
 |||||
 ||**User friendly**|+6||
 ||**Cost**|-5||
 |4.|**All terrain movable**|-16||
 ||**Use of standard parts**|-7||
-||**360 degree rotation**|+18||
+||**180 degree rotation**|+18||
