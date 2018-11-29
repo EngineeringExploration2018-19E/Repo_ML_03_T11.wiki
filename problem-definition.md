@@ -38,23 +38,23 @@
 |    01 |Energy resource|
 |    02 |	Stable |
 |  03   |Rugged        |
-|  04   |360 degree rotation|
+|  04   |180 degree rotation|
 | 05	 |User friendly|
 
 ### 1.2 Prioritize the identified design objectives
 **Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)**
 
-|Objectives  |	Stable |Energy resource |360 degree rotation |	Rugged | User friendly | Marks |
+|Objectives  |	Stable |Energy resource |180 degree rotation |	Rugged | User friendly | Marks |
 |-------------|---------|------------------------|---------------------------|----------|----------------------|-----|
  |Stable |*	| 0	| 0	| 1	| 1	| 2 |
 |Energy resource|1	| *	 | 1	| 1	| 1	| 4 |
-| 360 degree rotation |1	| 0	| *	| 1	| 1 |  3 |
+| 180 degree rotation |1	| 0	| *	| 1	| 1 |  3 |
 |   Rugged |0	| 0	| 0	| *	| 0	| 0  |
 | User friendly |0	|0	|0	|1	|*	|1 |
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
 1.	Energy resource
-2.	360 degree rotation
+2.	180 degree rotation
 3.	Stable 
 4.	Userfriendly 
 5.	Rugged 
@@ -65,23 +65,23 @@
 
 “Design a stable and automated missile launching device. The energy resource should be battery as the device is automatically operated. It should be rugged and userfriendly.”
 
-### 1.3Identify constraints
+### 1.3 Identify constraints
 1. It should weigh less than 3kg
 2. Minimum cost should be 4k
 3. Resource energy should last up to 3 hrs
-4. Minimum distance covered by missile should be 6 feet
-5. It should store minimum of 15-20 missiles. 
+4. Minimum distance covered by missile should be 4 feet
+5. It should store minimum of 5-6 missiles. 
 
 **Problem definitionversion1.2**
 
-“Design a stable and automated missile launching device. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg. The minimum range of the projectile should be 6 feet and the device should be capable of storing 15-20 missiles. The energy resource should be battery and last at least for 3 hours. It should be rugged and userfriendly”
+“Design a stable and automated missile launching device. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg. The minimum range of the projectile should be 6 feet and the device should be capable of storing 5-6 missiles. The energy resource should be battery and last at least for 3 hours. It should be rugged and userfriendly”
 
 ### Establish functions
- 1.  360 degree rotation
+ 1.  180 degree rotation
 2.  Launch multiple missiles at a time
 3.  Auto reloads the missiles
 4.  All terrain movable
 
 **Problem definitionversion1.3**
 
-“Design an attractive, stable and automated missile launching device. It should be all terrain movable and should be able to launch multiple missiles at a time. User should be able to set the target and launch the missile. The missiles should be automatically reloaded. The minimum range of the projectile should be 6 feet and the device should be capable of storing 15-20 missiles. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg.  The resource energy should last at least for 3 hours. The launcher should be 360 degree rotatable. It should be rugged and userfriendly.”
+“Design an attractive, stable and automated missile launching device. It should be all terrain movable and should be able to launch multiple missiles at a time. User should be able to set the target and launch the missile. The missiles should be automatically reloaded. The minimum range of the projectile should be 4 feet and the device should be capable of storing 5-6 missiles. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg.  The resource energy should last at least for 3 hours. The launcher should be 360 degree rotatable. It should be rugged and user-friendly.”
