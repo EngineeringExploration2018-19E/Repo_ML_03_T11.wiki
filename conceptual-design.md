@@ -1,7 +1,7 @@
 ### Task 2.1: For the chosen need statement, write the problem definition 
 
 “Design an attractive, stable and automated missile launching device. It should be all terrain movable and should be able to launch multiple missiles at a time. User should be able to set the target and launch the missile. The missiles should
-be automatically reloaded. The minimum range of the projectile should be 6 feet and the device should be capable of storing 15-20 missiles. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg.  The resource energy should last at least for 3 hours. The launcher should be 360 degree rotatable. It should be rugged and userfriendly.”
+be automatically reloaded. The minimum range of the projectile should be 6 feet and the device should be capable of storing 5-6 missiles. Cost of the missile launcher should not exceed 4k and weight should not exceed 3kg.  The resource energy should last at least for 3 hours. The launcher should be 180 degree rotatable. It should be rugged and user_friendly.”
 
 ### Task 2.2: Write Use case diagram to represent the above system.
 ![capture](https://user-images.githubusercontent.com/42520163/45890903-bebabb00-bde1-11e8-9268-a0c613ae39b4.PNG)
