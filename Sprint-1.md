@@ -27,6 +27,8 @@ Fig.3
 
 #### 5.2.3. Electrical/Electronic Circuit Diagram
 
+![loading and launching](https://user-images.githubusercontent.com/42520163/49615794-9f8cfc00-f9d4-11e8-8ee2-b311f3bbaedf.PNG)
+
 #### 5.2.4. Flowchart
 
 #### 5.2.5. Test Plan
