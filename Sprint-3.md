@@ -15,7 +15,8 @@
 5.4.4. Flowchart
 
 5.4.5. Test Plan
-At the end of sprint 3, we had expected our integrated launching and loading system on the chassis powered by a servo motor to perform the desired function of rotating the launching system clockwise and anticlockwise. 
+
+ At the end of sprint 3, we had expected our integrated launching and loading system on the chassis powered by a servo motor to perform the desired function of rotating the launching system clockwise and anticlockwise. 
 
 5.4.6. Fabricated Sub System
 
@@ -24,6 +25,7 @@ At the end of sprint 3, we had expected our integrated launching and loading sys
 
 
 5.4.7. Test Results
-This phase was quite simple. It was just that we had to place the launching and loading par on the chassis. This phase mainly dealt with the completion of the entire project.
+
+ This phase was quite simple. It was just that we had to place the launching and loading par on the chassis. This phase mainly dealt with the completion of the entire project.
 
 
