@@ -21,7 +21,9 @@ Fig.3
 
 |Sl.no|Part name|Materials with which the part is made up of|Description about part|Quantity required|
 |----|------|------|--------|--------|
-|||||
+|1|loading bade|Acrylic sheet|3 mm |1|
+|2|Rotary blade|Acrylic sheet|4 mm |1|
+|3|U-shape base|Acrylic sheet|3 mm |1|
 
 5.2.3. Electrical/Electronic Circuit Diagram
 
@@ -29,13 +31,16 @@ Fig.3
 
 5.2.5. Test Plan
 
+At the end of sprint 1, we were expecting the rotary blade to move smoothly for loading when powered by a dc motor and relay to control the speed of the dc motor using delay function in Arduino. two high rpm dc motors are powered by nine-volt battery.
+So when the integration of sprint 1 is done, we were expecting the above mentioned functions to be achieved.
+
 5.2.6. Fabricated Sub System
 
 ![p_20181120_181156](https://user-images.githubusercontent.com/42520163/49610530-da873380-f9c4-11e8-80b9-f14096c11eda.jpg)
 
-
 5.2.7. Test Results
 
+During the testing phase of subsystem 1, we wanted to see if the launching mechanism was working properly and the loading mechanism was functioning properly as programmed. The results were as expected as the both of the mechanism that is loading and launching did function properly and the dc motors and the dial motor worked equally well.
 
 
 
@@ -50,7 +55,4 @@ Fig.3
 
 
 
-![p_20181120_181141](https://user-images.githubusercontent.com/42520163/49610559-ed9a0380-f9c4-11e8-83de-671e30a2a4d0.jpg)
-![img-20181130-wa0016](https://user-images.githubusercontent.com/42520163/49610571-f7bc0200-f9c4-11e8-9361-5893cfed553a.jpg)
-![img-20181130-wa0015](https://user-images.githubusercontent.com/42520163/49610577-fb4f8900-f9c4-11e8-8ef9-55572d617b79.jpg)
 
