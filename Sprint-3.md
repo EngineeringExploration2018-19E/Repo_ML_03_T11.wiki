@@ -12,6 +12,10 @@
 
 5.4.3. Electrical/Electronic Circuit Diagram
 
+![main](https://user-images.githubusercontent.com/42520163/49615819-af0c4500-f9d4-11e8-9d80-220ebbe1f635.PNG)
+
+
+
 5.4.4. Flowchart
 
 5.4.5. Test Plan
