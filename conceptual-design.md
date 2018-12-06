@@ -114,20 +114,20 @@ The Best concept selected is **Design Idea 1**
 ||**Use of standard parts**|+7|standard parts such as spring, capillary track is used|
 ||**180 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
 |||||
-||**User friendly**|+6||
-||**Cost**|-5||
-|2.|**All terrain movable**|+16||
-||**Use of standard parts**|+7||
-||**180 degree rotation**|+18||
+||**User friendly**|+6|it is less user-friendly as it has only one motor to control|
+||**Cost**|-5|it cost high as it has standard parts such as servo motor|
+|2.|**All terrain movable**|+16|it has capillary track which helps to move in all terrain|
+||**Use of standard parts**|+7|standard parts such as servo motor is used|
+||**180 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
 |||||
-||**User friendly**|0||
-||**Cost**|0||
-|3.|**All terrain movable**|0||
-||**Use of standard parts**|0||
-||**180 degree rotation**|0||
+||**User friendly**|0|-|
+||**Cost**|0|-|
+|3.|**All terrain movable**|0|-|
+||**Use of standard parts**|0|-|
+||**180 degree rotation**|0|-|
 |||||
-||**User friendly**|+6||
-||**Cost**|-5||
-|4.|**All terrain movable**|-16||
-||**Use of standard parts**|-7||
-||**180 degree rotation**|+18||
+||**User friendly**|+6|it is less user-friendly as it has only one motor to control|
+||**Cost**|-5|it cost high as it has standard parts such as servo motor|
+|4.|**All terrain movable**|-16|it has wheels which is not all terrain|
+||**Use of standard parts**|-7|it does not use standard parts|
+||**180 degree rotation**|+18|it is featured with clockwise and anticlockwise rotation of the launcher|
