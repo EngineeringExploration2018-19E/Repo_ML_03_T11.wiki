@@ -32,11 +32,14 @@ Fig.4
 
 5.2.3. Electrical/Electronic Circuit Diagram
 
+![movementc](https://user-images.githubusercontent.com/42520163/49615814-ab78be00-f9d4-11e8-91a2-d6fdac57a141.PNG)
+
+
 5.2.4. Flowchart
 
 5.2.5. Test Plan
 
-At the end of sprint 2, we had expected our base to move in every directions which is powered by rlay , dc motor and a battery. movement program is uploaded in arduino and controlled by using MIT bluetooth app.
+At the end of sprint 2, we had expected our base to move in every direction which is powered by a relay , dc motor and a battery. movement program is uploaded in arduino and controlled by using MIT bluetooth app.
 
 5.2.6. Fabricated Sub System
 
